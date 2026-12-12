@@ -1,14 +1,12 @@
 # constraint-auditor
 
-**Your agent stopped following its own rules and nobody noticed.**
+**Which entry first broke the rule?**
 
-![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+Give the auditor a [set of rules](examples/decaying/constraints.yaml) and a [transcript](examples/decaying/journal.md). It checks each entry for required and forbidden patterns, reports the first violation and shows how the failures are distributed across the run.
+
+The example has three violations. Compare it with the [stable transcript](examples/stable/journal.md) to see what changes.
+
 ![CI](https://github.com/homayoun-safarpour/agent-constraint-auditor/actions/workflows/ci.yml/badge.svg)
-
-Agent reliability: audit agent transcripts against declared rules and fail CI when a rule breaks (exit 0, 2 or 1).
-
-constraint-auditor is a command-line check that tests every event in an AI agent's transcript against rules that a person has declared in YAML. We built it because an agent can keep passing its tests while it stops following its rules, such as advancing after a failed lint check, and only the transcript records that change. Given rules that are regular expressions, each forbidden or required in every event, it counts the violations in each quarter of the transcript and returns exit 0 (CLEAN), 2 (DECAY) or 1 (ERROR) with an optional Markdown report, so that a CI job or an agent loop can stop when a rule breaks.
 
 ```bash
 git clone https://github.com/homayoun-safarpour/agent-constraint-auditor
@@ -24,7 +22,7 @@ That command exits 2. The same audit on `examples/stable/` exits 0.
 
 ![agent-constraint-auditor: agent transcript is checked by YAML rules on every event; the result is DECAY with exit 2](docs/readme-flow.svg)
 
-[How it works](#how-it-works) · [Results](#what-each-result-means) · [Limits](#limits) · [Interview pack](docs/INTERVIEW.md) · [Cite](#citation) · Part of [a small open stack for checking AI agents and their judges](https://homayoun-safarpour.github.io)
+[How it works](#how-it-works) · [Exit codes](#what-each-result-means) · [Limits](#limits) · [More projects](https://homayoun-safarpour.github.io/#projects)
 
 ## What each result means
 
@@ -106,7 +104,7 @@ constraint-auditor audit --constraints examples/jsonl_bad_timestamp/constraints.
 | `constraintauditor.decay` | Computes the quarter rates and the slope, and writes the report |
 | `constraintauditor.cli` | The `audit`, `check-constraints` and `parse-transcript` commands |
 
-Interview pack: [docs/INTERVIEW.md](docs/INTERVIEW.md), three questions and a two-minute demo.
+[Two-minute audit walkthrough](docs/INTERVIEW.md).
 
 ## Limits
 

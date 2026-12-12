@@ -25,29 +25,25 @@ def test_readme_first_screen_locks_clone_install_command_and_output():
     assert "cd agent-constraint-auditor && pip install -e ." in head
     assert FIRST_SCREEN_COMMAND in head
     assert FIRST_SCREEN_OUTPUT in head
-    assert "Interview pack" not in head
+    assert "docs/INTERVIEW.md" not in head
     assert "verdict=CLEAN" not in head
     assert "\u2014" not in head
 
 
-def test_readme_install_comes_before_problem_and_interview_pack():
+def test_readme_install_comes_before_problem_and_notes():
     pip_at = README.find("pip install -e .")
     assert 0 <= pip_at < README.find("## The problem")
     assert 0 <= pip_at < README.find("## What each result means")
-    assert 0 <= pip_at < README.find("Interview pack")
+    assert 0 <= pip_at < README.find("docs/INTERVIEW.md")
 
 
 def test_readme_opening_paragraph_sits_before_clone():
     clone_at = README.find("git clone")
-    opening = [
-        line
-        for line in README[:clone_at].splitlines()
-        if line.startswith("constraint-auditor is ")
-    ]
-    assert len(opening) == 1
-    words = len(opening[0].split())
-    assert 70 <= words <= 110, words
-    assert "We built it because" in opening[0]
+    assert clone_at > 0
+    opening = README[:clone_at]
+    for path in ("examples/decaying/constraints.yaml", "examples/decaying/journal.md", "examples/stable/journal.md"):
+        assert f"({path})" in opening
+        assert (ROOT / path).is_file()
 
 
 def test_readme_has_no_em_dash():

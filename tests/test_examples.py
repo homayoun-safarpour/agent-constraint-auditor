@@ -38,11 +38,11 @@ def test_readme_spoken_h1_is_constraint_auditor():
     assert "agent-constraint-auditor" in README
 
 
-def test_readme_first_screen_matches_top100_craft():
+def test_readme_opens_with_a_reproducible_example():
     pip_at = README.find("pip install")
-    interview_at = README.find("Interview pack")
+    notes_at = README.find("docs/INTERVIEW.md")
     contracts_at = README.find("## Use this when")
-    assert 0 <= pip_at < interview_at
+    assert 0 <= pip_at < notes_at
     assert 0 <= pip_at < contracts_at
     head = "\n".join(README.splitlines()[:22])
     assert "# constraint-auditor" in head
@@ -52,7 +52,7 @@ def test_readme_first_screen_matches_top100_craft():
     assert "constraint-auditor audit" in head
     assert "verdict=DECAY exit=2" in head
     assert "verdict=CLEAN exit=0" not in head
-    assert "Interview pack" not in head
+    assert "docs/INTERVIEW.md" not in head
 
 
 def test_readme_links_examples_matrix():

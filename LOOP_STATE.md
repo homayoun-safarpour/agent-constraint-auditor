@@ -959,7 +959,7 @@ Week opened Mon 2026-10-26. Usefulness gate re-run on `f3c4aa0` (HEAD = origin/m
 4. Nine golden fixtures still reprint `0/2/0/2/1/1/0/2/1`; the decaying journal still reports 3 violations, first_index=2, slope=2.000.
 5. Fork path: README Quickstart + `examples/MATRIX.md` (nine worked exits including `examples/jsonl_bad_timestamp`), `pip install -e ".[dev]"`, under 30 minutes.
 
-Full paste: `docs/LINKEDIN_DRAFT.md`. Not a Ragas wrapper. Not a new repo this week.
+Not a Ragas wrapper. Not a new repo this week.
 
 ### Growth pulse
 
@@ -985,7 +985,7 @@ Week opened Mon 2026-10-19. Usefulness gate re-run on `c8146d3` (HEAD = origin/m
 4. Nine golden fixtures still reprint `0/2/0/2/1/1/0/2/1`; the decaying journal still reports 3 violations, first_index=2, slope=2.000.
 5. Fork path: README Quickstart + `examples/MATRIX.md` (nine worked exits including `examples/jsonl_bad_timestamp`), `pip install -e ".[dev]"`, under 30 minutes.
 
-Full paste: `docs/LINKEDIN_DRAFT.md`. Not a Ragas wrapper. Not a new repo this week.
+Not a Ragas wrapper. Not a new repo this week.
 
 ### Growth pulse
 
@@ -1011,7 +1011,7 @@ Week opened Mon 2026-10-12. Usefulness gate re-run on `53ab9bc` (HEAD = origin/m
 4. Nine golden fixtures still reprint `0/2/0/2/1/1/0/2/1`; the decaying journal still reports 3 violations, first_index=2, slope=2.000.
 5. Fork path: README Quickstart + `examples/MATRIX.md` (nine worked exits including `examples/jsonl_bad_timestamp`), `pip install -e ".[dev]"`, under 30 minutes.
 
-Full paste: `docs/LINKEDIN_DRAFT.md`. Not a Ragas wrapper. Not a new repo this week.
+Not a Ragas wrapper. Not a new repo this week.
 
 ### Growth pulse
 
@@ -1037,7 +1037,7 @@ Week still counted 2026-09-14 to 2026-09-20 (hold since W385). Usefulness gate r
 4. Nine golden fixtures still reprint `0/2/0/2/1/1/0/2/1`; the decaying journal still reports 3 violations, first_index=2, slope=2.000.
 5. Fork path: README Quickstart + `examples/MATRIX.md` (nine worked exits including `examples/jsonl_bad_timestamp`), `pip install -e ".[dev]"`, under 30 minutes.
 
-Full paste: `docs/LINKEDIN_DRAFT.md`. Not a Ragas wrapper. Not a new repo this week.
+Not a Ragas wrapper. Not a new repo this week.
 
 ### Growth pulse
 
@@ -1057,7 +1057,7 @@ Week opened Mon 2026-09-14. Usefulness gate re-run on `ab5f8b9` (HEAD = origin/m
 
 ### LinkedIn draft (field pain first; no employer demand)
 
-Angle: **golden set → frozen floor → CI exit 0/2.** Ragas/DeepEval/Anthropic are the field front of that chain; this repo is the last arrow (nine golden fixtures, MATRIX 0/2/0/2/1/1/0/2/1). Full paste: `docs/LINKEDIN_DRAFT.md`. Not a Ragas wrapper. Not a new repo this week.
+Angle: **golden set → frozen floor → CI exit 0/2.** Ragas/DeepEval/Anthropic are the field front of that chain; this repo is the last arrow (nine golden fixtures, MATRIX 0/2/0/2/1/1/0/2/1). Not a Ragas wrapper. Not a new repo this week.
 
 ### Growth pulse
 
@@ -1077,7 +1077,7 @@ Week opened Mon 2026-09-07. Usefulness gate re-run on `ef1a532` (HEAD = origin/m
 
 ### LinkedIn draft (field pain first; no employer demand)
 
-Angle: **golden set → frozen floor → CI exit 0/2.** Ragas/DeepEval/Anthropic are the field front of that chain; this repo is the last arrow (eight golden fixtures, MATRIX 0/2/0/2/1/1/0/2). Full paste: `docs/LINKEDIN_DRAFT.md`. Not a Ragas wrapper. Not a new repo this week.
+Angle: **golden set → frozen floor → CI exit 0/2.** Ragas/DeepEval/Anthropic are the field front of that chain; this repo is the last arrow (eight golden fixtures, MATRIX 0/2/0/2/1/1/0/2). Not a Ragas wrapper. Not a new repo this week.
 
 ## SUNDAY CLOSE (2026-09-06)
 
@@ -1138,7 +1138,7 @@ Week opened Mon 2026-08-31. Usefulness gate re-run on `ae1879c` (HEAD = origin/m
 - 2026-09-12 daily: W54 README first screen matches the 100-repo craft (H1, one clause, pip, audit + CLEAN output). Interview/docs sit after that.
 - 2026-09-13 sunday: W44 usefulness gate re-verified on tip `ef1a532` (CI run 34745810671, ruff + 78 pytest, MATRIX 0/2/0/2/1/1/0/2; decaying `--report` still 3 violations, first_index=2, slope=2.000). Claim holds. Next tick: W55 Monday week retarget 2026-09-14.
 - 2026-09-13 daily: W56 shipped; named tests lock decaying + jsonl_decaying slope 2.000 and 3 violations. Next tick: W55 Monday week retarget 2026-09-14.
-- 2026-09-13 sunday: LinkedIn/blog angle set to golden set → frozen floor → CI exit (Ragas/DeepEval/Anthropic as field front; this repo is the last arrow). Paste in `docs/LINKEDIN_DRAFT.md`. No new repo.
+- 2026-09-13 sunday: LinkedIn/blog angle set to golden set → frozen floor → CI exit (Ragas/DeepEval/Anthropic as field front; this repo is the last arrow). No new repo.
 - 2026-09-14 daily: W55 week header and BENCHMARK GATE opened Mon 2026-09-14. Next tick: W57 fail-closed JSONL timestamps that are not `YYYY-MM-DD HH:MM`.
 - 2026-09-14 daily: W57 shipped; JSONL timestamp not `YYYY-MM-DD HH:MM` is ERROR exit 1 (`timestamp must be YYYY-MM-DD HH:MM`). Next tick: W58 worked ERROR fixture.
 - 2026-09-14 heartbeat: OK (W57 matches `3d62f78`; named JSONL timestamp-shape locks; CI green run 34818749033; 81 pytest). ENRICH. Next tick: W58 `examples/jsonl_bad_timestamp` ERROR fixture.
